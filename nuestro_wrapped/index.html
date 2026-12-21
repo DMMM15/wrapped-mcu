@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Nuestro Wrapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Conexión al archivo de estilos CSS externo -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="story-shell" id="storyFrame">
+    <div class="progress-bar-wrap" id="progressBar"></div>
+
+    <div class="top-controls">
+      <span class="brand-tag">Nuestro Wrapped</span>
+      <button class="pause-btn" id="pauseBtn" aria-label="Pausar o reanudar">
+        <svg id="pauseIcon" viewBox="0 0 24 24"><path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/></svg>
+      </button>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Slide 1: Portada -->
+    <section class="slide slide-1 active" data-slide="0">
+      <div class="eyebrow">Resumen especial</div>
+      <h1 id="coverTitle">Nuestro Wrapped</h1>
+      <p class="subtitle" id="coverSubtitle">Un resumen de todo lo que hemos vivido</p>
+      <button class="btn-primary" id="startBtn">Empezar</button>
+    </section>
+
+    <!-- Slide 2: El Tiempo -->
+    <section class="slide slide-2" data-slide="1">
+      <div class="eyebrow">El tiempo</div>
+      <h2>Desde que empezó todo</h2>
+      <div class="counter-grid">
+        <div class="counter-days">
+          <div class="num" id="daysVal">0</div>
+          <div class="counter-label">Días</div>
+        </div>
+        <div class="counter-box">
+          <div class="num" id="hoursVal">00</div>
+          <div class="counter-label">Horas</div>
+        </div>
+        <div class="counter-box">
+          <div class="num" id="minsVal">00</div>
+          <div class="counter-label">Minutos</div>
+        </div>
+        <div class="counter-box">
+          <div class="num" id="secsVal">00</div>
+          <div class="counter-label">Segundos</div>
+        </div>
+      </div>
+      <p class="counter-footer" id="counterFooter">cada segundo cuenta contigo 🫶</p>
+    </section>
+
+    <!-- Slide 3: La Canción -->
+    <section class="slide slide-3" data-slide="2">
+      <div class="eyebrow">La canción</div>
+      <h2>La que me recuerda a ti</h2>
+      <div class="song-card">
+        <div class="vinyl"><div class="vinyl-core"></div></div>
+        <div class="song-meta">
+          <div class="song-title" id="songTitle">Eres Tú</div>
+          <div class="song-artist" id="songArtist">Emmanuel Cortés</div>
+          <div class="song-phrase" id="songPhrase">En repetición siempre</div>
+          <div class="eq"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <a class="btn-primary btn-spotify" id="spotifyLink" href="https://open.spotify.com/search/Eres%20Tu%20Emmanuel%20Cortes" target="_blank" rel="noopener noreferrer">Escuchar en Spotify</a>
+    </section>
+
+    <!-- Slide 4: Top 3 Momentos -->
+    <section class="slide slide-4" data-slide="3">
+      <div class="eyebrow">Top 3 momentos</div>
+      <h2>Los que guardo primero</h2>
+      <div class="moments-list" id="momentsList"></div>
+    </section>
+
+    <!-- Slide 5: Nivel -->
+    <section class="slide slide-5" data-slide="4">
+      <div class="eyebrow">Nivel</div>
+      <h2>Nivel de qué tanto me gustas</h2>
+      <div class="level-wrap">
+        <div class="level-value" id="levelValue">0%</div>
+        <div class="level-track" id="levelTrack">
+          <div class="level-bar" id="levelBar"></div>
+        </div>
+        <p class="level-sub" id="levelSub">y mucho mas...</p>
+      </div>
+    </section>
+
+    <!-- Slide 6: Próximo capítulo -->
+    <section class="slide slide-6" data-slide="5">
+      <div class="eyebrow">Próximo capítulo</div>
+      <h2>Aún quedan capítulos por escribir</h2>
+      <p class="closing-intro" id="closingIntro">Espero que este año que empieza sea aún mejor y con más experiencias juntos.</p>
+      <div class="chapters-list" id="chaptersList"></div>
+      <button class="btn-primary" id="restartBtn">Volver al inicio</button>
+    </section>
+  </div>
+
+  <!-- Conexión al archivo JavaScript externo -->
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
